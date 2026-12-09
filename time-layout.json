@@ -1,0 +1,68 @@
+{
+  "sampleTime": "10:49",
+  "centreX": 240,
+  "columnCentres": [
+    190,
+    290
+  ],
+  "gradient": {
+    "angleDegreesFromVertical": 10,
+    "bottomBrightness": 0.68,
+    "topBrightness": 1,
+    "topWhiteMix": 0.22,
+    "accentHighlightSaturationBoost": 1.18,
+    "hoursSetting": "neutralGrey",
+    "hourGreyBottom": "b3b3b3",
+    "hourGreyTop": "e6e6e6",
+    "minutesSetting": "accentColour"
+  },
+  "fonts": [
+    {
+      "key": "infocal",
+      "name": "Fenix",
+      "settingIndex": 0,
+      "height": 118,
+      "rowYs": [
+        109,
+        235
+      ],
+      "widths": [
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76
+      ],
+      "glyphScale": 0.99,
+      "glyphGrowth": 1,
+      "aodOutlineWidth": 2
+    },
+    {
+      "key": "balance2",
+      "name": "Amazfit / Balance 2",
+      "settingIndex": 1,
+      "height": 128,
+      "rowYs": [
+        100,
+        232
+      ],
+      "widths": [
+        82,
+        48,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82
+      ]
+    }
+  ]
+}

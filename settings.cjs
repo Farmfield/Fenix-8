@@ -1,0 +1,10 @@
+const baseline=require('./settings-baseline.json');
+const retained=[0,1,3,5,7,9,12,14,17,19];
+const colours=baseline.rows.find(r=>r.key==='mainColour').choices.map((c,i)=>({...c,legacyIndex:i})).filter((_,i)=>retained.includes(i));
+const fields=[...baseline.rows[0].choices,{name:'Wind',key:'wind'}];
+const labels=['Top left','Bottom left','Top right','Bottom right','Left circle','Right circle','Main','Accent','Background','Font'];
+const defaults=[5,12,1,2,8,4,0,4,0,0];
+const rows=labels.map((label,i)=>({label,key:i<6?'field'+i:['main','accent','base','font'][i-6],base:i<6?100100+i*100:[100700,100720,100740,100774][i-6],editId:i<6?201+i:[307,308,309,313][i-6],initial:defaults[i],choices:i<6?fields:i<8?colours:i===8?[{name:'Dark (default)',hex:null},...colours]:[{name:'Infocal font'},{name:'Balance 2'}]}));
+rows[9].choices[0].name='Fenix';
+rows.forEach((r,i)=>r.choiceIds=r.choices.map((c,n)=>i===6||i===7?c.legacyIndex:i===8?(n?c.legacyIndex+1:0):n));
+module.exports={colours,fields,rows};

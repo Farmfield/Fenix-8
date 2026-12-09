@@ -1,0 +1,127 @@
+{
+  "setting": "mainColour",
+  "defaultIndex": 0,
+  "defaultMainColour": "217785",
+  "themes": [
+    {
+      "index": 0,
+      "name": "Teal",
+      "mainColour": "217785",
+      "asset": "theme/background-0.png"
+    },
+    {
+      "index": 1,
+      "name": "Turquoise",
+      "mainColour": "2cbfae",
+      "asset": "theme/background-1.png"
+    },
+    {
+      "index": 2,
+      "name": "Mint",
+      "mainColour": "5acb99",
+      "asset": "theme/background-2.png"
+    },
+    {
+      "index": 3,
+      "name": "Green",
+      "mainColour": "50b65b",
+      "asset": "theme/background-3.png"
+    },
+    {
+      "index": 4,
+      "name": "Lime",
+      "mainColour": "96bd3f",
+      "asset": "theme/background-4.png"
+    },
+    {
+      "index": 5,
+      "name": "Yellow",
+      "mainColour": "e5cc43",
+      "asset": "theme/background-5.png"
+    },
+    {
+      "index": 6,
+      "name": "Gold",
+      "mainColour": "e5a43c",
+      "asset": "theme/background-6.png"
+    },
+    {
+      "index": 7,
+      "name": "Orange",
+      "mainColour": "ff6b2c",
+      "asset": "theme/background-7.png"
+    },
+    {
+      "index": 8,
+      "name": "Coral",
+      "mainColour": "ef6351",
+      "asset": "theme/background-8.png"
+    },
+    {
+      "index": 9,
+      "name": "Red",
+      "mainColour": "e84444",
+      "asset": "theme/background-9.png"
+    },
+    {
+      "index": 10,
+      "name": "Crimson",
+      "mainColour": "cb3b60",
+      "asset": "theme/background-10.png"
+    },
+    {
+      "index": 11,
+      "name": "Rose",
+      "mainColour": "df548d",
+      "asset": "theme/background-11.png"
+    },
+    {
+      "index": 12,
+      "name": "Pink",
+      "mainColour": "e375bb",
+      "asset": "theme/background-12.png"
+    },
+    {
+      "index": 13,
+      "name": "Magenta",
+      "mainColour": "cb4cc7",
+      "asset": "theme/background-13.png"
+    },
+    {
+      "index": 14,
+      "name": "Purple",
+      "mainColour": "9d60d7",
+      "asset": "theme/background-14.png"
+    },
+    {
+      "index": 15,
+      "name": "Violet",
+      "mainColour": "785ed7",
+      "asset": "theme/background-15.png"
+    },
+    {
+      "index": 16,
+      "name": "Indigo",
+      "mainColour": "5b6dd6",
+      "asset": "theme/background-16.png"
+    },
+    {
+      "index": 17,
+      "name": "Blue",
+      "mainColour": "438edb",
+      "asset": "theme/background-17.png"
+    },
+    {
+      "index": 18,
+      "name": "Sky",
+      "mainColour": "4fb7df",
+      "asset": "theme/background-18.png"
+    },
+    {
+      "index": 19,
+      "name": "Cyan",
+      "mainColour": "39c7d4",
+      "asset": "theme/background-19.png"
+    }
+  ]
+}

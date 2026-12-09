@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480" fill="none">
+  <title>Fenix 8 background foundation</title>
+  <desc>Edge-to-edge blue and charcoal dial with six side panels, an angular central surface, soft colour fades and recessed seams. Background artwork only.</desc>
+
+  <defs>
+    <!-- The display itself is the boundary: there is no bezel or perimeter stroke. -->
+    <clipPath id="display-clip">
+      <circle cx="240" cy="240" r="240"/>
+    </clipPath>
+    <path id="centre-panel" d="M80 61.1146 A240 240 0 0 1 400 61.1146 L346 116 V364 L400 418.8854 A240 240 0 0 1 80 418.8854 L134 364 V116 Z"/>
+    <clipPath id="centre-clip">
+      <use href="#centre-panel"/>
+    </clipPath>
+
+    <linearGradient id="dial-base" x1="80" y1="45" x2="370" y2="449" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#244c5b"/>
+      <stop offset=".43" stop-color="#262b2d"/>
+      <stop offset=".7" stop-color="#23282b"/>
+      <stop offset="1" stop-color="#204b5c"/>
+    </linearGradient>
+
+    <linearGradient id="upper-left" x1="27" y1="111" x2="141" y2="177" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#23576a"/>
+      <stop offset=".42" stop-color="#244653"/>
+      <stop offset=".8" stop-color="#222c31"/>
+      <stop offset="1" stop-color="#191f23"/>
+    </linearGradient>
+    <linearGradient id="upper-right" x1="373" y1="89" x2="461" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#191f22"/>
+      <stop offset=".48" stop-color="#1b2327"/>
+      <stop offset="1" stop-color="#203c48"/>
+    </linearGradient>
+    <linearGradient id="lower-left" x1="133" y1="312" x2="36" y2="391" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1c2327"/>
+      <stop offset=".55" stop-color="#252e33"/>
+      <stop offset="1" stop-color="#244350"/>
+    </linearGradient>
+    <linearGradient id="lower-right" x1="345" y1="325" x2="453" y2="385" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1a2226"/>
+      <stop offset=".42" stop-color="#253740"/>
+      <stop offset="1" stop-color="#245264"/>
+    </linearGradient>
+
+    <linearGradient id="middle-left" x1="0" y1="235" x2="139" y2="235" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#235f74"/>
+      <stop offset=".35" stop-color="#23586b"/>
+      <stop offset=".75" stop-color="#224653"/>
+      <stop offset="1" stop-color="#1c343e"/>
+    </linearGradient>
+    <linearGradient id="middle-right" x1="341" y1="235" x2="480" y2="235" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1b333d"/>
+      <stop offset=".4" stop-color="#204c5c"/>
+      <stop offset="1" stop-color="#235e72"/>
+    </linearGradient>
+    <linearGradient id="middle-light" x1="0" y1="171" x2="0" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#74b2c3" stop-opacity=".09"/>
+      <stop offset=".48" stop-color="#74b2c3" stop-opacity="0"/>
+      <stop offset="1" stop-color="#050c10" stop-opacity=".13"/>
+    </linearGradient>
+
+    <radialGradient id="centre-upper-light" cx="109" cy="37" r="283" gradientUnits="userSpaceOnUse" gradientTransform="translate(0 3) scale(1 .95)">
+      <stop stop-color="#246b83" stop-opacity=".97"/>
+      <stop offset=".42" stop-color="#245365" stop-opacity=".75"/>
+      <stop offset=".76" stop-color="#26404a" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#26404a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="centre-lower-light" cx="349" cy="473" r="242" gradientUnits="userSpaceOnUse" gradientTransform="translate(0 37.84) scale(1 .92)">
+      <stop stop-color="#155b75" stop-opacity=".98"/>
+      <stop offset=".42" stop-color="#1d4b5e" stop-opacity=".86"/>
+      <stop offset=".76" stop-color="#253941" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#253941" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="centre-sheen" x1="145" y1="156" x2="321" y2="275" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a5bdc3" stop-opacity=".025"/>
+      <stop offset="1" stop-color="#a5bdc3" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Shadows are confined to the display and baked into the watch PNG. -->
+    <filter id="side-panel-shadow" x="-20" y="151" width="520" height="174" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.5" result="blur"/>
+      <feOffset in="blur" dy="2" result="offset"/>
+      <feFlood flood-color="#03090c" flood-opacity=".72"/>
+      <feComposite in2="offset" operator="in" result="shadow"/>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="centre-shadow" x="-16" y="-16" width="512" height="516" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+      <feOffset in="blur" dy="1.8" result="offset"/>
+      <feFlood flood-color="#03080b" flood-opacity=".82"/>
+      <feComposite in2="offset" operator="in" result="shadow"/>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#display-clip)">
+    <circle cx="240" cy="240" r="240" fill="url(#dial-base)"/>
+
+    <g id="side-panels">
+      <path id="top-left-panel" d="M80 61.1146 L134 116 V171 H10.1326 A240 240 0 0 1 80 61.1146 Z" fill="url(#upper-left)"/>
+      <path id="top-right-panel" d="M400 61.1146 A240 240 0 0 1 469.8674 171 H346 V116 Z" fill="url(#upper-right)"/>
+      <path id="bottom-left-panel" d="M7.621 300 H134 V364 L80 418.8854 A240 240 0 0 1 7.621 300 Z" fill="url(#lower-left)"/>
+      <path id="bottom-right-panel" d="M346 300 H472.379 A240 240 0 0 1 400 418.8854 L346 364 Z" fill="url(#lower-right)"/>
+
+      <g id="middle-panels" filter="url(#side-panel-shadow)">
+        <path d="M10.1326 171 H134 V300 H7.621 A240 240 0 0 1 10.1326 171 Z" fill="url(#middle-left)"/>
+        <path d="M346 171 H469.8674 A240 240 0 0 1 472.379 300 H346 Z" fill="url(#middle-right)"/>
+      </g>
+      <path d="M10.1326 171 H134 V300 H7.621 A240 240 0 0 1 10.1326 171 Z M346 171 H469.8674 A240 240 0 0 1 472.379 300 H346 Z" fill="url(#middle-light)"/>
+
+      <!-- Fine lighting follows the panel joins, never the circumference. -->
+      <path d="M10.1326 171.5 H134 M346 171.5 H469.8674" stroke="#7fb4c3" stroke-opacity=".13"/>
+      <path d="M7.621 300 H134 M346 300 H472.379" stroke="#071116" stroke-opacity=".56"/>
+    </g>
+
+    <g id="central-surface">
+      <use href="#centre-panel" fill="#282b2d" filter="url(#centre-shadow)"/>
+      <g clip-path="url(#centre-clip)">
+        <path d="M0 0 H480 V480 H0 Z" fill="url(#centre-upper-light)"/>
+        <path d="M0 0 H480 V480 H0 Z" fill="url(#centre-lower-light)"/>
+        <path d="M0 0 H480 V480 H0 Z" fill="url(#centre-sheen)"/>
+      </g>
+      <path d="M80 61.1146 L134 116 V364 L80 418.8854" stroke="#7899a3" stroke-opacity=".1" stroke-width=".8"/>
+      <path d="M400 61.1146 L346 116 V364 L400 418.8854" stroke="#071115" stroke-opacity=".32" stroke-width=".8"/>
+    </g>
+  </g>
+</svg>

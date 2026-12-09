@@ -1,0 +1,59 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 1138492,
+    "appName": "Fenix 8",
+    "appType": "watchface",
+    "version": {
+      "code": 17,
+      "name": "1.0.16"
+    },
+    "icon": "icon.png",
+    "cover": [
+      "preview.png"
+    ],
+    "vender": "Farmfield",
+    "description": "Personal Fenix 8 watch face with editable complications"
+  },
+  "runtime": {
+    "apiVersion": {
+      "minVersion": "1.0.0",
+      "target": "1.0.0",
+      "compatible": "1.0.0"
+    }
+  },
+  "permissions": [],
+  "targets": {
+    "active-max": {
+      "designWidth": 480,
+      "module": {
+        "watchface": {
+          "path": "watchface/index",
+          "main": 1,
+          "editable": 1,
+          "lockscreen": 1
+        }
+      },
+      "platforms": [
+        {
+          "name": "Balance 2",
+          "deviceSource": 9568512
+        },
+        {
+          "name": "Balance 2",
+          "deviceSource": 9568513
+        },
+        {
+          "name": "Balance 2",
+          "deviceSource": 9568515
+        }
+      ]
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "Fenix 8"
+    }
+  },
+  "defaultLanguage": "en-US"
+}

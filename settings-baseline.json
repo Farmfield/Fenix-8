@@ -1,0 +1,666 @@
+{
+  "source": {
+    "project": "Infocal Classic",
+    "version": "1.0.30",
+    "manifest": "../classic/app.json",
+    "runtime": "../classic/watchface/index.js"
+  },
+  "status": "Native settings baseline; background variants derive from Main, and time artwork supports both fonts with Main hours and Accent minutes. The live watch runtime and complications are not implemented yet.",
+  "rows": [
+    {
+      "key": "field1",
+      "name": "Field 1",
+      "interaction": "native-list",
+      "default": "date",
+      "choices": [
+        {
+          "name": "Date",
+          "key": "date"
+        },
+        {
+          "name": "World time",
+          "key": "world"
+        },
+        {
+          "name": "Distance",
+          "key": "distance"
+        },
+        {
+          "name": "Battery",
+          "key": "battery"
+        },
+        {
+          "name": "Steps",
+          "key": "steps"
+        },
+        {
+          "name": "Next sunrise / sunset",
+          "key": "sun"
+        },
+        {
+          "name": "Calories",
+          "key": "calories"
+        },
+        {
+          "name": "Heart rate",
+          "key": "heart"
+        },
+        {
+          "name": "Temperature",
+          "key": "temperature"
+        },
+        {
+          "name": "Sunrise",
+          "key": "sunrise"
+        },
+        {
+          "name": "Sunset",
+          "key": "sunset"
+        },
+        {
+          "name": "Empty",
+          "key": "empty"
+        }
+      ]
+    },
+    {
+      "key": "field2",
+      "name": "Field 2",
+      "interaction": "native-list",
+      "default": "world",
+      "choices": [
+        {
+          "name": "Date",
+          "key": "date"
+        },
+        {
+          "name": "World time",
+          "key": "world"
+        },
+        {
+          "name": "Distance",
+          "key": "distance"
+        },
+        {
+          "name": "Battery",
+          "key": "battery"
+        },
+        {
+          "name": "Steps",
+          "key": "steps"
+        },
+        {
+          "name": "Next sunrise / sunset",
+          "key": "sun"
+        },
+        {
+          "name": "Calories",
+          "key": "calories"
+        },
+        {
+          "name": "Heart rate",
+          "key": "heart"
+        },
+        {
+          "name": "Temperature",
+          "key": "temperature"
+        },
+        {
+          "name": "Sunrise",
+          "key": "sunrise"
+        },
+        {
+          "name": "Sunset",
+          "key": "sunset"
+        },
+        {
+          "name": "Empty",
+          "key": "empty"
+        }
+      ]
+    },
+    {
+      "key": "field3",
+      "name": "Field 3",
+      "interaction": "native-list",
+      "default": "distance",
+      "choices": [
+        {
+          "name": "Date",
+          "key": "date"
+        },
+        {
+          "name": "World time",
+          "key": "world"
+        },
+        {
+          "name": "Distance",
+          "key": "distance"
+        },
+        {
+          "name": "Battery",
+          "key": "battery"
+        },
+        {
+          "name": "Steps",
+          "key": "steps"
+        },
+        {
+          "name": "Next sunrise / sunset",
+          "key": "sun"
+        },
+        {
+          "name": "Calories",
+          "key": "calories"
+        },
+        {
+          "name": "Heart rate",
+          "key": "heart"
+        },
+        {
+          "name": "Temperature",
+          "key": "temperature"
+        },
+        {
+          "name": "Sunrise",
+          "key": "sunrise"
+        },
+        {
+          "name": "Sunset",
+          "key": "sunset"
+        },
+        {
+          "name": "Empty",
+          "key": "empty"
+        }
+      ]
+    },
+    {
+      "key": "field4",
+      "name": "Field 4",
+      "interaction": "native-list",
+      "default": "battery",
+      "choices": [
+        {
+          "name": "Date",
+          "key": "date"
+        },
+        {
+          "name": "World time",
+          "key": "world"
+        },
+        {
+          "name": "Distance",
+          "key": "distance"
+        },
+        {
+          "name": "Battery",
+          "key": "battery"
+        },
+        {
+          "name": "Steps",
+          "key": "steps"
+        },
+        {
+          "name": "Next sunrise / sunset",
+          "key": "sun"
+        },
+        {
+          "name": "Calories",
+          "key": "calories"
+        },
+        {
+          "name": "Heart rate",
+          "key": "heart"
+        },
+        {
+          "name": "Temperature",
+          "key": "temperature"
+        },
+        {
+          "name": "Sunrise",
+          "key": "sunrise"
+        },
+        {
+          "name": "Sunset",
+          "key": "sunset"
+        },
+        {
+          "name": "Empty",
+          "key": "empty"
+        }
+      ]
+    },
+    {
+      "key": "field5",
+      "name": "Field 5",
+      "interaction": "native-list",
+      "default": "steps",
+      "choices": [
+        {
+          "name": "Date",
+          "key": "date"
+        },
+        {
+          "name": "World time",
+          "key": "world"
+        },
+        {
+          "name": "Distance",
+          "key": "distance"
+        },
+        {
+          "name": "Battery",
+          "key": "battery"
+        },
+        {
+          "name": "Steps",
+          "key": "steps"
+        },
+        {
+          "name": "Next sunrise / sunset",
+          "key": "sun"
+        },
+        {
+          "name": "Calories",
+          "key": "calories"
+        },
+        {
+          "name": "Heart rate",
+          "key": "heart"
+        },
+        {
+          "name": "Temperature",
+          "key": "temperature"
+        },
+        {
+          "name": "Sunrise",
+          "key": "sunrise"
+        },
+        {
+          "name": "Sunset",
+          "key": "sunset"
+        },
+        {
+          "name": "Empty",
+          "key": "empty"
+        }
+      ]
+    },
+    {
+      "key": "field6",
+      "name": "Field 6",
+      "interaction": "native-list",
+      "default": "sun",
+      "choices": [
+        {
+          "name": "Date",
+          "key": "date"
+        },
+        {
+          "name": "World time",
+          "key": "world"
+        },
+        {
+          "name": "Distance",
+          "key": "distance"
+        },
+        {
+          "name": "Battery",
+          "key": "battery"
+        },
+        {
+          "name": "Steps",
+          "key": "steps"
+        },
+        {
+          "name": "Next sunrise / sunset",
+          "key": "sun"
+        },
+        {
+          "name": "Calories",
+          "key": "calories"
+        },
+        {
+          "name": "Heart rate",
+          "key": "heart"
+        },
+        {
+          "name": "Temperature",
+          "key": "temperature"
+        },
+        {
+          "name": "Sunrise",
+          "key": "sunrise"
+        },
+        {
+          "name": "Sunset",
+          "key": "sunset"
+        },
+        {
+          "name": "Empty",
+          "key": "empty"
+        }
+      ]
+    },
+    {
+      "key": "mainColour",
+      "name": "Main",
+      "interaction": "native-cycle",
+      "default": "217785",
+      "choices": [
+        {
+          "name": "Teal",
+          "hex": "217785"
+        },
+        {
+          "name": "Turquoise",
+          "hex": "2cbfae"
+        },
+        {
+          "name": "Mint",
+          "hex": "5acb99"
+        },
+        {
+          "name": "Green",
+          "hex": "50b65b"
+        },
+        {
+          "name": "Lime",
+          "hex": "96bd3f"
+        },
+        {
+          "name": "Yellow",
+          "hex": "e5cc43"
+        },
+        {
+          "name": "Gold",
+          "hex": "e5a43c"
+        },
+        {
+          "name": "Orange",
+          "hex": "ff6b2c"
+        },
+        {
+          "name": "Coral",
+          "hex": "ef6351"
+        },
+        {
+          "name": "Red",
+          "hex": "e84444"
+        },
+        {
+          "name": "Crimson",
+          "hex": "cb3b60"
+        },
+        {
+          "name": "Rose",
+          "hex": "df548d"
+        },
+        {
+          "name": "Pink",
+          "hex": "e375bb"
+        },
+        {
+          "name": "Magenta",
+          "hex": "cb4cc7"
+        },
+        {
+          "name": "Purple",
+          "hex": "9d60d7"
+        },
+        {
+          "name": "Violet",
+          "hex": "785ed7"
+        },
+        {
+          "name": "Indigo",
+          "hex": "5b6dd6"
+        },
+        {
+          "name": "Blue",
+          "hex": "438edb"
+        },
+        {
+          "name": "Sky",
+          "hex": "4fb7df"
+        },
+        {
+          "name": "Cyan",
+          "hex": "39c7d4"
+        }
+      ]
+    },
+    {
+      "key": "accentColour",
+      "name": "Accent",
+      "interaction": "native-cycle",
+      "default": "ff6b2c",
+      "choices": [
+        {
+          "name": "Teal",
+          "hex": "217785"
+        },
+        {
+          "name": "Turquoise",
+          "hex": "2cbfae"
+        },
+        {
+          "name": "Mint",
+          "hex": "5acb99"
+        },
+        {
+          "name": "Green",
+          "hex": "50b65b"
+        },
+        {
+          "name": "Lime",
+          "hex": "96bd3f"
+        },
+        {
+          "name": "Yellow",
+          "hex": "e5cc43"
+        },
+        {
+          "name": "Gold",
+          "hex": "e5a43c"
+        },
+        {
+          "name": "Orange",
+          "hex": "ff6b2c"
+        },
+        {
+          "name": "Coral",
+          "hex": "ef6351"
+        },
+        {
+          "name": "Red",
+          "hex": "e84444"
+        },
+        {
+          "name": "Crimson",
+          "hex": "cb3b60"
+        },
+        {
+          "name": "Rose",
+          "hex": "df548d"
+        },
+        {
+          "name": "Pink",
+          "hex": "e375bb"
+        },
+        {
+          "name": "Magenta",
+          "hex": "cb4cc7"
+        },
+        {
+          "name": "Purple",
+          "hex": "9d60d7"
+        },
+        {
+          "name": "Violet",
+          "hex": "785ed7"
+        },
+        {
+          "name": "Indigo",
+          "hex": "5b6dd6"
+        },
+        {
+          "name": "Blue",
+          "hex": "438edb"
+        },
+        {
+          "name": "Sky",
+          "hex": "4fb7df"
+        },
+        {
+          "name": "Cyan",
+          "hex": "39c7d4"
+        }
+      ]
+    },
+    {
+      "key": "backgroundColour",
+      "name": "Background",
+      "interaction": "native-cycle",
+      "default": "000000",
+      "choices": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Teal",
+          "hex": "217785"
+        },
+        {
+          "name": "Turquoise",
+          "hex": "2cbfae"
+        },
+        {
+          "name": "Mint",
+          "hex": "5acb99"
+        },
+        {
+          "name": "Green",
+          "hex": "50b65b"
+        },
+        {
+          "name": "Lime",
+          "hex": "96bd3f"
+        },
+        {
+          "name": "Yellow",
+          "hex": "e5cc43"
+        },
+        {
+          "name": "Gold",
+          "hex": "e5a43c"
+        },
+        {
+          "name": "Orange",
+          "hex": "ff6b2c"
+        },
+        {
+          "name": "Coral",
+          "hex": "ef6351"
+        },
+        {
+          "name": "Red",
+          "hex": "e84444"
+        },
+        {
+          "name": "Crimson",
+          "hex": "cb3b60"
+        },
+        {
+          "name": "Rose",
+          "hex": "df548d"
+        },
+        {
+          "name": "Pink",
+          "hex": "e375bb"
+        },
+        {
+          "name": "Magenta",
+          "hex": "cb4cc7"
+        },
+        {
+          "name": "Purple",
+          "hex": "9d60d7"
+        },
+        {
+          "name": "Violet",
+          "hex": "785ed7"
+        },
+        {
+          "name": "Indigo",
+          "hex": "5b6dd6"
+        },
+        {
+          "name": "Blue",
+          "hex": "438edb"
+        },
+        {
+          "name": "Sky",
+          "hex": "4fb7df"
+        },
+        {
+          "name": "Cyan",
+          "hex": "39c7d4"
+        }
+      ]
+    },
+    {
+      "key": "heightLines",
+      "name": "Height lines",
+      "interaction": "native-cycle",
+      "default": "On",
+      "choices": [
+        "Off",
+        "On"
+      ]
+    },
+    {
+      "key": "weatherStyle",
+      "name": "Weather",
+      "interaction": "native-cycle",
+      "default": "Classic",
+      "choices": [
+        "Classic",
+        "Neo"
+      ]
+    },
+    {
+      "key": "heartStyle",
+      "name": "Heart",
+      "interaction": "native-cycle",
+      "default": "Classic",
+      "choices": [
+        "Classic",
+        "Neo"
+      ]
+    },
+    {
+      "key": "fontStyle",
+      "name": "Font",
+      "interaction": "native-cycle",
+      "default": "Infocal font",
+      "choices": [
+        "Infocal font",
+        "Balance 2"
+      ]
+    },
+    {
+      "key": "markerStyle",
+      "name": "Markers",
+      "interaction": "native-cycle",
+      "default": "Edge lines",
+      "choices": [
+        "Edge lines",
+        "Ticks",
+        "None"
+      ]
+    }
+  ]
+}
