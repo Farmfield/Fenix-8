@@ -5,8 +5,8 @@
   "description": "Personal Fenix 8 watch face with editable complications for Amazfit Balance 2",
   "scripts": {
     "assets": "node build-compact.cjs",
-    "build": "node -r ./scripts/compact-tga.cjs ./node_modules/@zeppos/zeus-cli/bin/main.js build -t \"Amazfit Balance 2\"",
-    "preview": "node -r ./scripts/compact-tga.cjs -r ./scripts/preview-qr.cjs ./node_modules/@zeppos/zeus-cli/bin/main.js preview -t \"Amazfit Balance 2\"",
+    "build": "node -r ./scripts/compact-tga.cjs ./scripts/zeus.cjs build -t \"Amazfit Balance 2\"",
+    "preview": "node -r ./scripts/compact-tga.cjs ./scripts/zeus.cjs preview -t \"Amazfit Balance 2\"",
     "test": "node test-settings.cjs && node test-compact.cjs"
   },
   "devDependencies": {
